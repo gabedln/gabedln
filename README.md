@@ -12,10 +12,6 @@
 </div>  
 
 <br/>  
-
-<div align="center">
-<img src="" align="center" style="width: 100%" />
-</div>  
   
 
 ### <div align="center">✨ I am Gabe De Leon, a 20 year old, BS Computer Science Sophomore studying at the University of the Philippines Los Baños ✨</div>  
